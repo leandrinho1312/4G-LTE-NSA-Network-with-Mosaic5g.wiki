@@ -13,7 +13,7 @@ The first step is to get the mosaic5g repository.
 git clone http://gitlab.eurecom.fr/mosaic5g/mosaic5g.git
 cd mosaic5g/
 ```
-> [!NOTE]
+> [!CONTENIDO]
 > Hisfbsjkdfjs
 > 1. https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Preliminary-steps
 > 1. [Preliminary Steps](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Preliminary-steps)
