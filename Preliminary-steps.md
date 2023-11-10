@@ -1,3 +1,5 @@
+### > [→PREVIOUS PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki) [→BACK TO HOME←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki) [→NEXT PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)
+
 OAI-HSS is based on Cassandra DB. To facilitate the installation and deployment procedure, we make use of docker.
 
 Install Ubuntu-based Docker and Cassandra as follows and configure for the HSS
