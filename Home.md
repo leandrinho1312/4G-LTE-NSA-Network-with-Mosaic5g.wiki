@@ -21,7 +21,3 @@ cd mosaic5g/
 > 5. [sysmoUSIM SJS1 SIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
 > 6. [sysmoISIM SJA2 SIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
 > 7. [SDN.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
-
-
-[aqui](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/blob/main/README.md)
-[hello](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/blob/main/spgwu.conf)
