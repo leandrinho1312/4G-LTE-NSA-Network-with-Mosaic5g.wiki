@@ -42,7 +42,7 @@ sudo gedit $(sudo oai-mme.conf-get)
 The mme.conf file have the next information:
 mme.conf
 
-[Configure SPGWC and SPGWU](https://github.com/SantiagoBH/5G-NSA-Network-with-Mosaic5g/wiki/Install-and-Build-CN#configure-spgwc-and-spgwu)
+## Configure SPGWC and SPGWU
 ```
 # we need to grant permissions:
 sudo snap connect oai-spgwc:log-observe
@@ -68,7 +68,7 @@ Moreover, It must be verified that the Firewall is activated, since if it is dea
 sudo ufw enable 
 sudo ufw status
 ```
-[Add a UE](https://github.com/SantiagoBH/5G-NSA-Network-with-Mosaic5g/wiki/Install-and-Build-CN#add-a-ue)
+## Add a UE
 
 There are a number of commands in oai-hss to manage the Cassandra DB.
 ```
@@ -80,7 +80,7 @@ In order to add/modify the 10 default users and update their APN.
 ```
 oai-hss.add-users -I208950000000001-208950000000010 -a oai.openair5G.eur
 ```
-[Start CN](https://github.com/SantiagoBH/5G-NSA-Network-with-Mosaic5g/wiki/Install-and-Build-CN#start-cn)
+## Start CN
 
 If everything is configured correctly, HSS, MME and SPGW can be launched with a single command:
 ```
