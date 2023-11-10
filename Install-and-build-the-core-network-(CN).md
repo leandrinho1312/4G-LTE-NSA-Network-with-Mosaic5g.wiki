@@ -41,6 +41,7 @@ sudo gedit $(sudo oai-mme.conf-get)
 ```
 The mme.conf file have the next information:
 mme.conf
+
 [Configure SPGWC and SPGWU](https://github.com/SantiagoBH/5G-NSA-Network-with-Mosaic5g/wiki/Install-and-Build-CN#configure-spgwc-and-spgwu)
 ```
 # we need to grant permissions:
