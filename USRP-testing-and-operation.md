@@ -4,7 +4,7 @@ sudo su  # Entrar en modo superusuario.
 apt-get install build-essential cmake libfftw3-dev libmbedtls-dev libboost-program-options-dev libconfig++-dev libsctp-dev git
 ```
 On the other hand, we have the installation of the front-end drivers for RF, which are necessary when connecting the Universal Software Radio Peripheral (USRP). 
-[Install UHD](https://github.com/SantiagoBH/5G-SA-Network-with-Open5gs-and-srsRAN/wiki/Preliminaries#install-uhd)
+[Install UHD](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/USRP-testing-and-operation#install-uhd)
 
 Firstly, it is necessary to install UHD (USRP Hardware Driver), which is an open-source software that enables applications to seamlessly transition to other USRP (Software-Defined Radio) SDR platforms.
 ```
