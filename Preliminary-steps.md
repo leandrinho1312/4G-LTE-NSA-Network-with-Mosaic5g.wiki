@@ -1,4 +1,5 @@
-### > [→PREVIOUS PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki) [→BACK TO HOME←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki) [→NEXT PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)
+
+
 
 OAI-HSS is based on Cassandra DB. To facilitate the installation and deployment procedure, we make use of docker.
 
@@ -25,3 +26,9 @@ docker start cassandra-docker            # start the container
 > * Every time you turn on the computer you must start the cassandra-docker container.
 >
 > * The Cassandra status must be enabled and the IP address is (172.17.0.2).
+
+***
+|←|⌂|→|
+| :---:         |     :---:      |          :---: |
+| [→PREVIOUS PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)   | [→BACK TO HOME←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)     | [→NEXT PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)    |
+***
