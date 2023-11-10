@@ -15,3 +15,4 @@ cd mosaic5g/
 ```
 > [!NOTE]
 > Hisfbsjkdfjs
+> 1. https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Preliminary-steps
