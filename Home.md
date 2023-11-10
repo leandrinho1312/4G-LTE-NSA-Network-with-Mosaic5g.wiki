@@ -24,3 +24,4 @@ cd mosaic5g/
 
 
 [aqui](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/blob/main/README.md)
+[hello](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/blob/main/spgwu.conf)
