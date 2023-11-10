@@ -7,8 +7,7 @@ The next figure shows the architecture of the network to be implemented.
 
 The first step is to get the mosaic5g repository.
 
-`git clone http://gitlab.eurecom.fr/mosaic5g/mosaic5g.git`
-
-`cd mosaic5g/`
-
-
+```
+git clone http://gitlab.eurecom.fr/mosaic5g/mosaic5g.git
+cd mosaic5g/
+```
