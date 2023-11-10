@@ -23,5 +23,5 @@ cd mosaic5g/
 > 3. [Install and build the core network (CN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/3.-Install-and-build-the-core-network-(CN))
 > 4. [Install and build an open radio access network (RAN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/4.-Install-and-build-an-open-radio-access-network-(RAN))
 > 5. [Local server with tunnel to the internet.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
-> 6. [sysmoUSIM SJS1 SIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
+> 6. [SysmoUSIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
 > 7. [SDN.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
