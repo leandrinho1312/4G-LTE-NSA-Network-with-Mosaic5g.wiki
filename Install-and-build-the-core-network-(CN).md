@@ -26,6 +26,7 @@ sudo gedit $(oai-hss.conf-get)
 ```
 The hss_rel14 file have the next information:
 hss_rel14
+
 ## Configure MME
 ```
 # We need to grant permissions:
