@@ -14,10 +14,10 @@ git clone http://gitlab.eurecom.fr/mosaic5g/mosaic5g.git
 cd mosaic5g/
 ```
 > **CONTENIDO**
-> 1. [Preliminary Steps.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Preliminary-steps)
-> 2. [USRP testing and operation.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/USRP-testing-and-operation)
-> 3. [Install and build the core network (CN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Install-and-build-the-core-network-(CN))
-> 4. [Install and build an open radio access network (RAN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/Install-and-build-an-open-radio-access-network-(RAN))
+> 1. [Preliminary Steps.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/1.-Preliminary-steps)
+> 2. [USRP testing and operation.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/2.-USRP-testing-and-operation)
+> 3. [Install and build the core network (CN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/3.-Install-and-build-the-core-network-(CN))
+> 4. [Install and build an open radio access network (RAN).](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/4.-Install-and-build-an-open-radio-access-network-(RAN))
 > 5. [sysmoUSIM SJS1 SIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
 > 6. [sysmoISIM SJA2 SIM card programming.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
 > 7. [SDN.](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki/)
