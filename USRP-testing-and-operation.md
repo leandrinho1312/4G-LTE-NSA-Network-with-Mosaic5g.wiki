@@ -13,6 +13,13 @@ cd      # Ir a la carpeta raíz.
 apt-get install autoconf automake build-essential ccache cmake cpufrequtils doxygen ethtool g++ git inetutils-tools libboost-all-dev libncurses5 libncurses5-dev libusb-1.0-0 libusb-1.0-0-dev libusb-dev python3-dev python3-mako python3-numpy python3-requests python3-scipy python3-setuptools python3-ruamel.yaml 
 ```
 
+***
+|←|⌂|→|
+| :---:         |     :---:      |          :---: |
+| [→PREVIOUS PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)   | [→BACK TO HOME←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)     | [→NEXT PAGE←](https://github.com/leandrinho1312/4G-LTE-NSA-Network-with-Mosaic5g/wiki)    |
+***
+
+
 Subsequently, it is necessary to download UHD, for which the git command is used as it allows cloning files from GitLab, GitHub, etc.
 ```
 git clone https://github.com/EttusResearch/uhd.git  # Clonar UHD de github.
