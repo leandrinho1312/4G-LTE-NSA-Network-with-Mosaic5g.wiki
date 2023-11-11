@@ -1,1 +1,0 @@
-Aquí va lo de la SIM
